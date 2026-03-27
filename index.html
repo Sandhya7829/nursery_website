@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Verdant Nursery provides high-quality indoor and outdoor plants, gardening supplies, and expert plant care advice to help you bring nature home.">
+    <meta name="keywords" content="nursery, plants, indoor plants, succulents, gardening, green, white, gardening services">
+    <meta name="author" content="Verdant Nursery">
+    <title>Verdant | Premium Plant Nursery</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "GardenStore",
+      "name": "Verdant Nursery",
+      "image": "https://images.unsplash.com/photo-1466692476877-361ad263dbfa?ixlib=rb-1.2.1&auto=format&fit=crop&w=1200&q=80",
+      "@id": "",
+      "url": "http://www.verdantnursery.com",
+      "telephone": "+1234567890",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Green Way",
+        "addressLocality": "Plant City",
+        "postalCode": "12345",
+        "addressCountry": "US"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    }
+    </script>
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <p>Free local delivery on orders over $50!</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <header id="header" class="header">
+        <nav class="nav-container container">
+            <a href="#" class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="logo-icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                Verdant
+            </a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#collection" class="nav-link">Collection</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">Our Story</a></li>
+                <li class="nav-item"><a href="#services" class="nav-link">Services</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Visit Us</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <!-- Using the generated image -- fallback to similar green unsplash if not found -->
+                <img src="assets/hero_bg.png" alt="A bright and lush plant nursery interior filled with various green indoor plants." fetchpriority="high">
+            </div>
+            <div class="hero-overlay"></div>
+            <div class="hero-content fade-in-up container">
+                <span class="hero-badge">Welcome to our Oasis</span>
+                <h1 class="hero-title">Bring <em>Nature</em> Into Your Home.</h1>
+                <p class="hero-subtitle">Discover our curated collection of vibrant indoor plants, exotic succulents, and essential care accessories wrapped in an elegant green and white aesthetic.</p>
+                <div class="hero-actions">
+                    <a href="#collection" class="btn btn-primary">Shop Collection</a>
+                    <a href="#about" class="btn btn-outline-white">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Collection Section -->
+        <section id="collection" class="collection section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-badge">New Arrivals</span>
+                    <h2 class="section-title">Fresh from the Greenhouse</h2>
+                    <p class="section-desc">Hand-picked and nurtured with care, these plants are ready to brighten your space.</p>
+                </div>
+                
+                <div class="grid plants-grid">
+                    <!-- Plant 1 -->
+                    <article class="plant-card scroll-reveal delay-1">
+                        <div class="plant-image-container">
+                            <span class="plant-tag">Bestseller</span>
+                            <img src="assets/monstera.jpg" alt="Monstera Deliciosa in a white pot" class="plant-image" loading="lazy">
+                            <div class="plant-action">
+                                <button class="btn btn-circle" aria-label="Add to cart">+</button>
+                            </div>
+                        </div>
+                        <div class="plant-info">
+                            <h3 class="plant-name">Monstera Deliciosa</h3>
+                            <p class="plant-price">$45.00</p>
+                        </div>
+                    </article>
+
+                    <!-- Plant 2 -->
+                    <article class="plant-card scroll-reveal delay-2">
+                        <div class="plant-image-container">
+                            <img src="assets/succulent.jpg" alt="Small Succulent Arrangement in white planters" class="plant-image" loading="lazy">
+                            <div class="plant-action">
+                                <button class="btn btn-circle" aria-label="Add to cart">+</button>
+                            </div>
+                        </div>
+                        <div class="plant-info">
+                            <h3 class="plant-name">Succulent Duo</h3>
+                            <p class="plant-price">$24.00</p>
+                        </div>
+                    </article>
+
+                    <!-- Plant 3 -->
+                    <article class="plant-card scroll-reveal delay-3">
+                        <div class="plant-image-container">
+                            <img src="assets/fiddle.jpg" alt="Fiddle Leaf Fig Tree by the window" class="plant-image" loading="lazy">
+                            <div class="plant-action">
+                                <button class="btn btn-circle" aria-label="Add to cart">+</button>
+                            </div>
+                        </div>
+                        <div class="plant-info">
+                            <h3 class="plant-name">Fiddle Leaf Fig</h3>
+                            <p class="plant-price">$85.00</p>
+                        </div>
+                    </article>
+                    
+                    <!-- Plant 4 -->
+                    <article class="plant-card scroll-reveal delay-4">
+                        <div class="plant-image-container">
+                            <img src="assets/snake-plant.jpg" alt="Snake Planet in a pristine white environment" class="plant-image" loading="lazy">
+                            <div class="plant-action">
+                                <button class="btn btn-circle" aria-label="Add to cart">+</button>
+                            </div>
+                        </div>
+                        <div class="plant-info">
+                            <h3 class="plant-name">Snake Plant</h3>
+                            <p class="plant-price">$35.00</p>
+                        </div>
+                    </article>
+                </div>
+                
+                <div class="text-center mt-lg scroll-reveal">
+                    <a href="#" class="btn btn-outline-green">View All Plants</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section-padding">
+            <div class="container">
+                <div class="grid about-grid">
+                    <div class="about-image-wrapper scroll-reveal">
+                        <img src="assets/about.jpg" alt="Owner tending to plants in a greenhouse" class="about-img" loading="lazy">
+                        <div class="about-experience">
+                            <span class="number">15+</span>
+                            <span class="text">Years<br>Growing</span>
+                        </div>
+                    </div>
+                    <div class="about-content scroll-reveal delay-2">
+                        <span class="section-badge">Our Story</span>
+                        <h2 class="section-title">Rooted in Passion and Growth.</h2>
+                        <p>At Verdant Nursery, we believe that bringing nature indoors has the power to transform both spaces and spirits. What started as a small local greenhouse has blossomed into a sanctuary for plant lovers.</p>
+                        <p>Every leaf tells a story, and every root connects us deeper to the earth. We pride ourselves on offering sustainably raised plants and expert guidance so your green companions can thrive in your care.</p>
+                        <ul class="about-features">
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Ethically & Sustainably Sourced
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Expert Plant Care Advice
+                            </li>
+                            <li>
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                Guaranteed Healthy Delivery
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section-padding">
+            <div class="container">
+                <div class="section-header text-center scroll-reveal">
+                    <span class="section-badge">Our Services</span>
+                    <h2 class="section-title">Beyond the Greenhouse</h2>
+                </div>
+                
+                <div class="grid services-grid">
+                    <div class="service-card scroll-reveal delay-1">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"></path><polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline><line x1="12" y1="22.08" x2="12" y2="12"></line></svg>
+                        </div>
+                        <h3>Plant Subscription</h3>
+                        <p>Receive a carefully curated new plant each month to steadily grow your home jungle.</p>
+                    </div>
+                    <div class="service-card scroll-reveal delay-2">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                        </div>
+                        <h3>Care Consultations</h3>
+                        <p>Struggling with a sad plant? Book a session with our botanists to diagnose and treat it.</p>
+                    </div>
+                    <div class="service-card scroll-reveal delay-3">
+                        <div class="icon-wrapper">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+                        </div>
+                        <h3>Interior Landscaping</h3>
+                        <p>We design, install, and maintain plant scapes for offices and private residences.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Contact -->
+        <section id="contact" class="newsletter section-padding">
+            <div class="container">
+                <div class="newsletter-box scroll-reveal">
+                    <div class="newsletter-content">
+                        <h2>Join Our Community</h2>
+                        <p>Subscribe to our newsletter for plant care tips, exclusive discounts, and early access to rare imports.</p>
+                        <form id="newsletter-form" class="subscribe-form">
+                            <div class="input-group">
+                                <label for="email-subscribe" class="sr-only">Email address</label>
+                                <input type="email" id="email-subscribe" placeholder="Enter your email address" required aria-label="Email Address">
+                                <button type="submit" class="btn btn-primary">Subscribe</button>
+                            </div>
+                            <div class="form-message" id="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container border-bottom footer-top">
+            <div class="grid footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="logo-icon"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+                        Verdant
+                    </a>
+                    <p>Cultivating peace, one leaf at a time. The premier destination for botanical lovers.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Explore</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Shop Plants</a></li>
+                        <li><a href="#about">Our Story</a></li>
+                        <li><a href="#services">Services</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Customer Care</h4>
+                    <ul>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Shipping Policy</a></li>
+                        <li><a href="#">Return Policy</a></li>
+                        <li><a href="#">Plant Care Guides</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Visit Us</h4>
+                    <address>
+                        123 Green Way<br>
+                        Plant City, PC 12345<br>
+                        <a href="mailto:hello@verdantnursery.com">hello@verdantnursery.com</a><br>
+                        <a href="tel:+11234567890">(123) 456-7890</a>
+                    </address>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Verdant Nursery. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+                <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+                <a href="#" aria-label="Pinterest"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"></path><path d="M12 14v7"></path><path d="M12 14c-1.5 2.5-3.5 2.5-5.5 0"></path><path d="M12 14a6 6 0 0 1 5-6"></path><path d="M12 14a6 6 0 0 0-5-6"></path></svg></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
